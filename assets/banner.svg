@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Verificador de Portas Abertas — MVP funcional">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="0.6" stop-color="#0c2a4d"/>
+      <stop offset="1" stop-color="#155e8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#fundo)"/>
+  <!-- grade de portas: abertas acesas, fechadas apagadas -->
+  <g font-family="Consolas, Menlo, monospace" font-size="16" text-anchor="middle">
+    <rect x="860" y="52" width="86" height="52" rx="10" fill="#0ea5e9"/>
+    <text x="903" y="84" fill="#ffffff" font-weight="700">22 ssh</text>
+    <rect x="962" y="52" width="86" height="52" rx="10" fill="#1e293b" stroke="#475569"/>
+    <text x="1005" y="84" fill="#94a3b8">23 telnet</text>
+    <rect x="1064" y="52" width="86" height="52" rx="10" fill="#0ea5e9"/>
+    <text x="1107" y="84" fill="#ffffff" font-weight="700">80 http</text>
+    <rect x="860" y="120" width="86" height="52" rx="10" fill="#1e293b" stroke="#475569"/>
+    <text x="903" y="152" fill="#94a3b8">445 smb</text>
+    <rect x="962" y="120" width="86" height="52" rx="10" fill="#0ea5e9"/>
+    <text x="1005" y="152" fill="#ffffff" font-weight="700">443 https</text>
+    <rect x="1064" y="120" width="86" height="52" rx="10" fill="#1e293b" stroke="#475569"/>
+    <text x="1107" y="152" fill="#94a3b8">3306 mysql</text>
+    <rect x="860" y="188" width="86" height="52" rx="10" fill="#1e293b" stroke="#475569"/>
+    <text x="903" y="220" fill="#94a3b8">3389 rdp</text>
+    <rect x="962" y="188" width="86" height="52" rx="10" fill="#1e293b" stroke="#475569"/>
+    <text x="1005" y="220" fill="#94a3b8">5432 pg</text>
+    <rect x="1064" y="188" width="86" height="52" rx="10" fill="#1e293b" stroke="#475569"/>
+    <text x="1107" y="220" fill="#94a3b8">6379 redis</text>
+  </g>
+  <text x="70" y="118" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Verificador de Portas Abertas</text>
+  <text x="72" y="168" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="25" fill="#dbeafe">Inventário defensivo TCP — só em máquinas autorizadas</text>
+  <text x="72" y="205" font-family="Consolas, Menlo, monospace" font-size="20" fill="#7dd3fc">python3 src/main.py 127.0.0.1 --portas 22,80,443</text>
+  <g>
+    <rect x="72" y="232" width="215" height="40" rx="20" fill="#0284c7"/>
+    <circle cx="98" cy="252" r="7" fill="#ffffff"/>
+    <text x="114" y="259" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">MVP FUNCIONAL</text>
+  </g>
+  <text x="308" y="259" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" fill="#bae6fd">15 testes passando · Python · sem dependências</text>
+<g aria-label="logotipo"><rect x="1088" y="18" width="94" height="94" rx="24" fill="#0f766e" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/><text x="1135" y="82" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff">▦</text></g>
+</svg>
